@@ -1,0 +1,18 @@
+{
+  "name": "jeweljothi-ops-crm",
+  "version": "2.0.0",
+  "description": "Production-ready Internal Client Work Tracking & Agency Operations CRM for JewelJothi Technologies",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "seed": "node server/seed-cli.js",
+    "backup": "node server/backup-cli.js",
+    "test": "node server/test-workflows.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "private": true
+}
+
